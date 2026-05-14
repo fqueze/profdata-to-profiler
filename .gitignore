@@ -1,0 +1,26 @@
+# Input artefacts (download from CI, do not commit).
+*.profdata
+*.tar.xz
+*.tar.zst
+crashreporter-symbols.zip
+firefox/
+libxul.sym
+libxul.so
+
+# Generated profiles.
+*.json
+!package.json
+!package-lock.json
+
+# Logs from PGO training runs.
+en-US.log
+*.log
+
+# Editor / OS.
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Claude Code metadata (local to your machine).
+.claude/
